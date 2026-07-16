@@ -1,0 +1,29 @@
+Temperature,Feels Like,Humidity,Pressure,Weather,Wind Speed,Clouds,Visibility,State,Capital
+29.37,31.85,61,1006,Overcast Clouds,1.59,100,10000,Andhra Pradesh,Amaravati
+23.36,24.28,97,1004,Broken Clouds,1.44,83,10000,Arunachal Pradesh,Itanagar
+26.44,26.44,94,1003,Overcast Clouds,1.26,96,10000,Assam,Dispur
+33.75,39.57,55,1000,Overcast Clouds,4.69,100,10000,Bihar,Patna
+25.11,25.9,85,1004,Overcast Clouds,6.93,100,9380,Chhattisgarh,Raipur
+26.6,26.6,80,1011,Overcast Clouds,3.87,93,10000,Goa,Panaji
+30.46,33.51,59,1005,Overcast Clouds,2.24,87,10000,Gujarat,Gandhinagar
+34.72,34.91,33,999,Clear Sky,0.73,0,10000,Haryana,Chandigarh
+20.84,20.34,52,1004,Broken Clouds,1.43,72,10000,Himachal Pradesh,Shimla
+26.61,26.61,78,1002,Broken Clouds,2.21,75,10000,Jharkhand,Ranchi
+23.83,24.1,70,1012,Overcast Clouds,5.35,99,10000,Karnataka,Bengaluru
+25.42,26.32,88,1013,Overcast Clouds,3.63,100,10000,Kerala,Thiruvananthapuram
+29.92,30.93,50,1004,Scattered Clouds,2.87,48,10000,Madhya Pradesh,Bhopal
+28.66,33.05,76,1008,Scattered Clouds,5.53,33,10000,Maharashtra,Mumbai
+22.47,23.28,96,1007,Light Rain,0.57,100,9941,Manipur,Imphal
+19.39,19.94,98,1008,Overcast Clouds,2.1,100,8148,Meghalaya,Shillong
+21.72,22.53,99,1007,Overcast Clouds,1.43,100,10000,Mizoram,Aizawl
+19.59,20.14,97,1008,Overcast Clouds,0.84,97,10000,Nagaland,Kohima
+26.79,29.53,83,1001,Overcast Clouds,2.96,100,10000,Odisha,Bhubaneswar
+34.72,34.91,33,999,Clear Sky,0.73,0,10000,Punjab,Chandigarh
+34.25,34.42,34,1001,Broken Clouds,3.74,59,10000,Rajasthan,Jaipur
+21.49,22.18,95,1009,Overcast Clouds,0.3,100,10000,Sikkim,Gangtok
+29.99,36.99,83,1007,Overcast Clouds,2.24,95,10000,Tamil Nadu,Chennai
+27.81,28.87,57,1008,Overcast Clouds,2.17,100,10000,Telangana,Hyderabad
+26.0,26.0,90,1005,Overcast Clouds,4.65,100,10000,Tripura,Agartala
+34.5,38.46,47,1000,Overcast Clouds,0.8,92,10000,Uttar Pradesh,Lucknow
+28.06,29.0,55,1002,Few Clouds,2.1,13,10000,Uttarakhand,Dehradun
+28.22,33.52,85,1001,Overcast Clouds,4.78,92,10000,West Bengal,Kolkata
